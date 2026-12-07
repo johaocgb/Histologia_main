@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Histología - Pancreas</title>
+    <title>Histología - Esofago</title>
     <!-- ==============================
      LIBRERÍAS EXTERNAS
 ============================== -->
@@ -16,9 +16,9 @@
     <!-- ==============================
      ESTILOS PROPIOS
 ============================== -->
-    <link rel="stylesheet" href="../../../css/estiloGeneral.css" /><!-- estilos globales -->
-    <link rel="stylesheet" href="../../../css/estiloVisor.css" /> <!-- visor -->
-    <link rel="stylesheet" href="../../../css/estiloPanel.css" /><!-- panel lateral -->
+    <link rel="stylesheet" href="../../../../css/estiloGeneral.css" /><!-- estilos globales -->
+    <link rel="stylesheet" href="../../../../css/estiloVisor.css" /> <!-- visor -->
+    <link rel="stylesheet" href="../../../../css/estiloPanel.css" /><!-- panel lateral -->
 
 
 </head>
@@ -27,13 +27,19 @@
 
     <!-- Header dinámico (cargado por JS) -->
     <div id="header-container"></div>
+
+    <div class="container-fluid mt-3 px-4">
+        <a href="../sis_digestivo.html" class="btn btn-outline-primary">
+            <i class="bi bi-arrow-left-circle"></i> Volver
+        </a>
+    </div>
     <!-- ==============================
      CONTENEDOR PRINCIPAL
 ============================== -->
     <div class="container-fluid container-pag">
 
         <div class="text-center my-4">
-            <h2 class="fw-bold text-primary">PWAGLERI - Sistema Digestivo - Pancreas</h2>
+            <h2 class="fw-bold text-primary">PWAGLERI - Sistema Digestivo - Esófago</h2>
         </div>
 
         <div class="row">
@@ -51,39 +57,34 @@
 
                         <div id="panel-descripcion">
 
-                            <h3 class="title">Pancreas</h3>
+                            <div class="paginador-focos">
+                                <a href="./esofago.html" class="foco-btn">1</a>
+                                <a href="./esofago2.html" class="foco-btn activo">2</a>
+                            </div>
+
+                            <h3 class="title">Esófago</h3>
 
                             <div class="text-content-area">
 
                                 <!-- = PÁGINA 4X (ACTIVA POR DEFECTO)-->
-                                <div class="pagina active" data-level="4" data-id="pancreas4x">
+                                <div class="pagina active" data-level="4" data-id="esofago4x">
                                     <p><strong>AUMENTO 4X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
-                                    <!-- <ul>
-                                        <li><strong>TI:</strong> Túnica íntima</li>
-                                        <li><strong>TM:</strong> Túnica media</li>
-                                        <li><strong>TA:</strong> Túnica adventicia</li>
-                                    </ul> -->
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
 
                                 <!-- = PÁGINA 10X -->
-                                <div class="pagina" data-level="10" data-id="pancreas10X">
+                                <div class="pagina" data-level="10" data-id="esofago10x">
                                     <p><strong>AUMENTO 10X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
 
-                                <div class="pagina" data-level="10" data-id="pancreas10X2">
-                                    <p><strong>AUMENTO 10X2:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
-                                </div>
 
                                 <!-- = PÁGINA 40X -->
+
+                                <div class="pagina" data-level="40" data-id="esofago40x">
+                                    <p><strong>AUMENTO 40X:</strong></p>
+                                    <p>AGREGAR INFORMACIÓN</p>
+                                </div>
 
 
                             </div>
@@ -156,20 +157,22 @@
 
                                 <!-- IMAGEN INICIAL (4X) -->
                                 <!-- data-inicial="true" define la imagen que se carga al inicio -->
-                                <button class="thumb-btn" data-level="4" data-id="pancreas4x"
-                                    data-src="img/pancreas/foco1/pancreas4x.jpg" data-inicial="true">
+                                <button class="thumb-btn" data-level="4" data-id="esofago4x"
+                                    data-src="../img/esofago/foco2/esofago2_4x.jpg" data-inicial="true">
                                 </button>
 
                                 <!-- IMAGEN 10X -->
-                                <button class="thumb-btn" data-level="10" data-id="pancreas10x"
-                                    data-src="img/pancreas/foco1/pancreas10x.jpg">
+                                <button class="thumb-btn" data-level="10" data-id="esofago10x"
+                                    data-src="../img/esofago/foco2/esofago2_10x.jpg">
                                 </button>
+
 
 
                                 <!-- IMÁGENES 40X -->
-                                <button class="thumb-btn" data-level="10" data-id="pancreas10X2"
-                                    data-src="img/pancreas/foco1/pancreas10X2.jpg">
+                                <button class="thumb-btn" data-level="40" data-id="esofago40x"
+                                    data-src="../img/esofago/foco2/esofago2_40x.jpg">
                                 </button>
+
 
 
 
@@ -221,44 +224,40 @@ Permiten navegar entre imágenes (niveles 4, 10, 40).
     -->
                                     <!-- CUADRANTE PARA LLEVAR A 10X DESDE 4X -->
 
-                                    <div data-parent="4" data-parent-id="pancreas4x" data-target="pancreas10x"
-                                        data-target-level="10" data-label="10X" data-x="0.2918" data-y="0.1031"
-                                        data-w="0.2439" data-h="0.1205">
-                                    </div>
 
-                                    <div data-parent="4" data-parent-id="pancreas4x" data-target="pancreas10X2"
-                                        data-target-level="10" data-label="10X2" data-x="0.8023" data-y="0.3482"
-                                        data-w="0.1921" data-h="0.1363">
-                                    </div>
 
 
                                     <!-- CUADRANTES PARA LLEVAR A 40X DESDE 10X -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-
-
-                                    <!-- ==============================
+    <!-- ==============================
      FOOTER DINÁMICO
 ============================== -->
-                                    <!-- Se carga contenido común (footer) mediante JS -->
-                                    <div id="footer-container"></div>
+    <!-- Se carga contenido común (footer) mediante JS -->
+    <div id="footer-container"></div>
 
-                                    <!-- ==============================
+    <!-- ==============================
      SCRIPTS
 ============================== -->
 
-                                    <!-- Plantilla: carga header/footer dinámicos -->
-                                    <script src="../../../js/plantilla.js"></script>
+    <!-- Plantilla: carga header/footer dinámicos -->
+    <script src="../../../../js/plantilla.js"></script>
 
-                                    <!-- Bootstrap JS (componentes interactivos) -->
-                                    <script
-                                        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap JS (componentes interactivos) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-                                    <!-- OpenSeadragon (motor del visor) -->
-                                    <script
-                                        src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+    <!-- OpenSeadragon (motor del visor) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
 
-                                    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
-                                    <script type="module" src="../../../js/main.js"></script>
+    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
+    <script type="module" src="../../../../js/main.js"></script>
 </body>
 
 </html>
