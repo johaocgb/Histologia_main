@@ -16,9 +16,9 @@
     <!-- ==============================
      ESTILOS PROPIOS
 ============================== -->
-    <link rel="stylesheet" href="../../../css/estiloGeneral.css" /><!-- estilos globales -->
-    <link rel="stylesheet" href="../../../css/estiloVisor.css" /> <!-- visor -->
-    <link rel="stylesheet" href="../../../css/estiloPanel.css" /><!-- panel lateral -->
+    <link rel="stylesheet" href="../../../../css/estiloGeneral.css" /><!-- estilos globales -->
+    <link rel="stylesheet" href="../../../../css/estiloVisor.css" /> <!-- visor -->
+    <link rel="stylesheet" href="../../../../css/estiloPanel.css" /><!-- panel lateral -->
 
 
 </head>
@@ -27,6 +27,12 @@
 
     <!-- Header dinámico (cargado por JS) -->
     <div id="header-container"></div>
+
+    <div class="container-fluid mt-3 px-4">
+        <a href="../sis_respiratorio.html" class="btn btn-outline-primary">
+            <i class="bi bi-arrow-left-circle"></i> Volver
+        </a>
+    </div>
     <!-- ==============================
      CONTENEDOR PRINCIPAL
 ============================== -->
@@ -51,6 +57,12 @@
 
                         <div id="panel-descripcion">
 
+                            <div class="paginador-focos">
+                                <a href="./pulmon.html" class="foco-btn">1</a>
+                                <a href="./pulmon2.html" class="foco-btn">2</a>
+                                <a href="./pulmon3.html" class="foco-btn activo">3</a>
+                            </div>
+
                             <h3 class="title">Pulmón</h3>
 
                             <div class="text-content-area">
@@ -69,14 +81,7 @@
                                 </div>
 
                                 <!-- = PÁGINA 10X -->
-                                <div class="pagina" data-level="10" data-id="pulmon10x1">
-                                    <p><strong>AUMENTO 10X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
-                                </div>
-
-                                <div class="pagina" data-level="10" data-id="pulmon10x2">
+                                <div class="pagina" data-level="10" data-id="pulmon10x">
                                     <p><strong>AUMENTO 10X:</strong></p>
                                     <p>
                                         AGREGAR INFORMACION
@@ -85,15 +90,8 @@
 
                                 <!-- = PÁGINA 40X -->
 
-                                <div class="pagina" data-level="40" data-id="pulmon40x1">
+                                <div class="pagina" data-level="40" data-id="pulmon40x">
                                     <p><strong>AUMENTO 40X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
-                                </div>
-
-                                <div class="pagina" data-level="40" data-id="pulmon40x2">
-                                    <p><strong>AUMENTO 40X2:</strong></p>
                                     <p>
                                         AGREGAR INFORMACION
                                     </p>
@@ -171,26 +169,17 @@
                                 <!-- IMAGEN INICIAL (4X) -->
                                 <!-- data-inicial="true" define la imagen que se carga al inicio -->
                                 <button class="thumb-btn" data-level="4" data-id="pulmon4x"
-                                    data-src="img/foco1/pulmon4x.jpg" data-inicial="true">
+                                    data-src="../img/foco3/pulmon3_4x.jpg" data-inicial="true">
                                 </button>
 
                                 <!-- IMAGEN 10X -->
                                 <button class="thumb-btn" data-level="10" data-id="pulmon10x1"
-                                    data-src="img/foco1/pulmon10x1.jpg">
+                                    data-src="../img/foco3/pulmon3_10x.jpg">
                                 </button>
-
-                                <button class="thumb-btn" data-level="10" data-id="pulmon10x2"
-                                    data-src="img/foco1/pulmon10x2.jpg">
-                                </button>
-
 
                                 <!-- IMÁGENES 40X -->
                                 <button class="thumb-btn" data-level="40" data-id="pulmon40x1"
-                                    data-src="img/foco1/pulmon40x1.jpg">
-                                </button>
-
-                                <button class="thumb-btn" data-level="40" data-id="pulmon40x2"
-                                    data-src="img/foco1/pulmon40x2.jpg">
+                                    data-src="../img/foco3/pulmon3_40x.jpg">
                                 </button>
 
 
@@ -242,54 +231,42 @@ Permiten navegar entre imágenes (niveles 4, 10, 40).
     -->
                                     <!-- CUADRANTE PARA LLEVAR A 10X DESDE 4X -->
 
-                                    <div data-parent="4" data-parent-id="pulmon4x" data-target="pulmon10x1"
-                                        data-target-level="10" data-label="10X1" data-x="0.1494" data-y="0.0792"
-                                        data-w="0.4001" data-h="0.2151">
-                                    </div>
 
-                                    <div data-parent="4" data-parent-id="pulmon4x" data-target="pulmon10x2"
-                                        data-target-level="10" data-label="10X2" data-x="0.6634" data-y="0.0902"
-                                        data-w="0.3302" data-h="0.2313">
-                                    </div>
 
 
                                     <!-- CUADRANTES PARA LLEVAR A 40X DESDE 10X -->
 
-                                    <div data-parent="10" data-parent-id="pulmon10x1" data-target="pulmon40x1"
-                                        data-target-level="40" data-label="40X1" data-x="0.2135" data-y="0.2576"
-                                        data-w="0.2712" data-h="0.1407">
-                                    </div>
 
-                                    <div data-parent="10" data-parent-id="pulmon10x2" data-target="pulmon40x2"
-                                        data-target-level="40" data-label="40X2" data-x="0.4795" data-y="0.297"
-                                        data-w="0.2420" data-h="0.1363">
-                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-
-
-                                    <!-- ==============================
+    <!-- ==============================
      FOOTER DINÁMICO
 ============================== -->
-                                    <!-- Se carga contenido común (footer) mediante JS -->
-                                    <div id="footer-container"></div>
+    <!-- Se carga contenido común (footer) mediante JS -->
+    <div id="footer-container"></div>
 
-                                    <!-- ==============================
+    <!-- ==============================
      SCRIPTS
 ============================== -->
 
-                                    <!-- Plantilla: carga header/footer dinámicos -->
-                                    <script src="../../../js/plantilla.js"></script>
+    <!-- Plantilla: carga header/footer dinámicos -->
+    <script src="../../../../js/plantilla.js"></script>
 
-                                    <!-- Bootstrap JS (componentes interactivos) -->
-                                    <script
-                                        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap JS (componentes interactivos) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-                                    <!-- OpenSeadragon (motor del visor) -->
-                                    <script
-                                        src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+    <!-- OpenSeadragon (motor del visor) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
 
-                                    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
-                                    <script type="module" src="../../../js/main.js"></script>
+    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
+    <script type="module" src="../../../../js/main.js"></script>
 </body>
 
 </html>
