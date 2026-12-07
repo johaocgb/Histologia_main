@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Histología - Glandula Salival Mucosa</title>
+    <title>Histología - Bazo</title>
     <!-- ==============================
      LIBRERÍAS EXTERNAS
 ============================== -->
@@ -16,9 +16,9 @@
     <!-- ==============================
      ESTILOS PROPIOS
 ============================== -->
-    <link rel="stylesheet" href="../../../css/estiloGeneral.css" /><!-- estilos globales -->
-    <link rel="stylesheet" href="../../../css/estiloVisor.css" /> <!-- visor -->
-    <link rel="stylesheet" href="../../../css/estiloPanel.css" /><!-- panel lateral -->
+    <link rel="stylesheet" href="../../../../css/estiloGeneral.css" /><!-- estilos globales -->
+    <link rel="stylesheet" href="../../../../css/estiloVisor.css" /> <!-- visor -->
+    <link rel="stylesheet" href="../../../../css/estiloPanel.css" /><!-- panel lateral -->
 
 
 </head>
@@ -27,6 +27,13 @@
 
     <!-- Header dinámico (cargado por JS) -->
     <div id="header-container"></div>
+
+    <div class="container-fluid mt-3 px-4">
+        <a href="../l_linfohematopoyetico.html" class="btn btn-outline-primary">
+            <i class="bi bi-arrow-left-circle"></i> Volver
+        </a>
+    </div>
+
     <!-- ==============================
      CONTENEDOR PRINCIPAL
 ============================== -->
@@ -51,6 +58,14 @@
 
                         <div id="panel-descripcion">
 
+                            <div class="paginador-focos">
+                                <a href="./bazo.html" class="foco-btn">1</a>
+                                <a href="./bazo2.html" class="foco-btn activo">2</a>
+                                <a href="./bazo3.html" class="foco-btn">3</a>
+                                <a href="./bazo4.html" class="foco-btn">4</a>
+                            </div>
+
+
                             <h3 class="title">Bazo</h3>
 
                             <div class="text-content-area">
@@ -58,31 +73,25 @@
                                 <!-- = PÁGINA 4X (ACTIVA POR DEFECTO)-->
                                 <div class="pagina active" data-level="4" data-id="bazo4x">
                                     <p><strong>AUMENTO 4X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
-                                    <!-- <ul>
-                                        <li><strong>TI:</strong> Túnica íntima</li>
-                                        <li><strong>TM:</strong> Túnica media</li>
-                                        <li><strong>TA:</strong> Túnica adventicia</li>
-                                    </ul> -->
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
 
                                 <!-- = PÁGINA 10X -->
                                 <div class="pagina" data-level="10" data-id="bazo10x">
                                     <p><strong>AUMENTO 10X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
+                                    <p>AGREGAR INFORMACIÓN</p>
+                                </div>
+
+                                <div class="pagina" data-level="10" data-id="bazo10x2">
+                                    <p><strong>AUMENTO 10X:</strong></p>
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
 
                                 <!-- = PÁGINA 40X -->
 
                                 <div class="pagina" data-level="40" data-id="bazo40x">
                                     <p><strong>AUMENTO 40X:</strong></p>
-                                    <p>
-                                        AGREGAR INFORMACION
-                                    </p>
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
                             </div>
 
@@ -154,18 +163,22 @@
 
                                 <!-- IMAGEN INICIAL (4X) -->
                                 <!-- data-inicial="true" define la imagen que se carga al inicio -->
-                                <button class="thumb-btn" data-level="4" data-id="bazo4x" data-src="img/bazo/foco1/4X.jpg"
-                                    data-inicial="true">
+                                <button class="thumb-btn" data-level="4" data-id="bazo4x"
+                                    data-src="../img/bazo/foco2/bazo2_4x.jpg" data-inicial="true">
                                 </button>
 
                                 <!-- IMAGEN 10X -->
                                 <button class="thumb-btn" data-level="10" data-id="bazo10x"
-                                    data-src="img/bazo/foco1/10X.jpg">
+                                    data-src="../img/bazo/foco2/bazo2_10x.jpg">
+                                </button>
+
+                                <button class="thumb-btn" data-level="10" data-id="bazo10x2"
+                                    data-src="../img/bazo/foco2/bazo2_10x2.jpg">
                                 </button>
 
                                 <!-- IMÁGENES 40X -->
                                 <button class="thumb-btn" data-level="40" data-id="bazo40x"
-                                    data-src="img/bazo/foco1/40X.jpg">
+                                    data-src="../img/bazo/foco2/bazo2_40x.jpg">
                                 </button>
 
 
@@ -185,64 +198,11 @@
     -->
                             <div id="config-etiquetas" style="display:none;">
 
-                                <div class="etiqueta-link" data-level="4" data-id="bazo4x" data-x="0.8385" data-y="0.306"
-                                    data-label="CA">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="4" data-id="bazo4x" data-x="0.6472" data-y="0.3098"
-                                    data-label="PB">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="4" data-id="bazo4x" data-x="0.531" data-y="0.3855"
-                                    data-label="PR">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="4" data-id="bazo4x" data-x="0.5058" data-y="0.181"
-                                    data-label="PR">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="4" data-id="bazo4x" data-x="0.365" data-y="0.1911"
-                                    data-label="TR">
-                                </div>
-
                                 <!-- ETIQUETAS en 10X -->
-                                <div class="etiqueta-link" data-level="10" data-id="bazo10x" data-x="0.3194" data-y="0.3381"
-                                    data-label="TR">
-                                </div>
 
-                                <div class="etiqueta-link" data-level="10" data-id="bazo10x" data-x="0.8109" data-y="0.2583"
-                                    data-label="TC">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="10" data-id="bazo10x" data-x="0.4329" data-y="0.0722"
-                                    data-label="AC">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="10" data-id="bazo10x" data-x="0.4436" data-y="0.1291"
-                                    data-label="PB">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="10" data-id="bazo10x" data-x="0.455" data-y="0.1631"
-                                    data-label="CG">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="10" data-id="bazo10x" data-x="0.4569" data-y="0.1897"
-                                    data-label="ZM">
-                                </div>
 
                                 <!-- ETIQUETAS en 40X -->
 
-                                <div class="etiqueta-link" data-level="40" data-id="bazo40x" data-x="0.5609" data-y="0.1392"
-                                    data-label="AC">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="40" data-id="bazo40x" data-x="0.3582" data-y="0.3668"
-                                    data-label="CG">
-                                </div>
-
-                                <div class="etiqueta-link" data-level="40" data-id="bazo40x" data-x="0.7163" data-y="0.2114"
-                                    data-label="PALS">
-                                </div>
 
                                 <!-- ==============================
     CUADRANTES (ENLACES ENTRE NIVELES)
@@ -264,40 +224,40 @@ Permiten navegar entre imágenes (niveles 4, 10, 40).
     -->
                                     <!-- CUADRANTE PARA LLEVAR A 10X DESDE 4X -->
 
-                                    <div data-parent="4" data-parent-id="bazo4x" data-target="bazo10x" data-target-level="10"
-                                        data-label="10X" data-x="0.5342" data-y="0.3256" data-w="0.4488"
-                                        data-h="0.1931">
-                                    </div>
 
                                     <!-- CUADRANTES PARA LLEVAR A 40X DESDE 10X -->
 
-                                    <div data-parent="10" data-parent-id="bazo10x" data-target="bazo40x" data-target-level="40"
-                                        data-label="40X" data-x="0.226" data-y="0.0207" data-w="0.3453" data-h="0.1730">
-                                    </div>
 
-                                    <!-- ==============================
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==============================
      FOOTER DINÁMICO
 ============================== -->
-                                    <!-- Se carga contenido común (footer) mediante JS -->
-                                    <div id="footer-container"></div>
+    <!-- Se carga contenido común (footer) mediante JS -->
+    <div id="footer-container"></div>
 
-                                    <!-- ==============================
+    <!-- ==============================
      SCRIPTS
 ============================== -->
 
-                                    <!-- Plantilla: carga header/footer dinámicos -->
-                                    <script src="../../../js/plantilla.js"></script>
+    <!-- Plantilla: carga header/footer dinámicos -->
+    <script src="../../../../js/plantilla.js"></script>
 
-                                    <!-- Bootstrap JS (componentes interactivos) -->
-                                    <script
-                                        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap JS (componentes interactivos) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-                                    <!-- OpenSeadragon (motor del visor) -->
-                                    <script
-                                        src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+    <!-- OpenSeadragon (motor del visor) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
 
-                                    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
-                                    <script type="module" src="../../../js/main.js"></script>
+    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
+    <script type="module" src="../../../../js/main.js"></script>
 </body>
 
 </html>

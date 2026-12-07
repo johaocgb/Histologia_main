@@ -1,16 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Histología</title>
+    <title>Histología - Sistema Linfohematopoyético</title>
 
     <!-- Bootstrap (layout y estilos) -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Iconos -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">	
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- ==============================
          ESTILOS PROPIOS
@@ -37,16 +37,27 @@
         <br>
 
         <!-- Descripción -->
-        <div class="parrafo-container">
-            <p class="parrafo" style="text-align: justify;">
-                El estudio histológico del sistema linfohematopoyético del Lagothrix permite 
-                comprender la organización microscópica de los tejidos encargados de la producción, 
-                maduración y distribución de las células sanguíneas, así como de los mecanismos de defensa inmunológica.
-                 Órganos como la médula ósea, el bazo y los ganglios linfáticos presentan estructuras celulares 
-                 especializadas que participan en la hematopoyesis y en la respuesta inmunitaria del organismo.
-                  Su análisis proporciona una base para entender la relación entre la organización de los tejidos 
-                  y las funciones que desempeñan en el mantenimiento de la homeostasis y la protección del individuo.
+        <div class="sistema-intro">
+
+            <p>
+                El sistema linfohematopoyético del Lagothrix está formado por
+                órganos y tejidos especializados que intervienen en la producción,
+                maduración y distribución de las células sanguíneas, así como
+                en la defensa inmunológica del organismo.
             </p>
+
+            <p>
+                Su estudio histológico permite comprender la organización
+                microscópica de órganos como el bazo, la médula ósea y los
+                ganglios linfáticos, identificando su participación en la
+                hematopoyesis y la respuesta inmunitaria.
+            </p>
+
+            <p>
+                Explora las muestras disponibles para observar sus
+                estructuras a diferentes aumentos.
+            </p>
+
         </div>
         <br>
 
@@ -55,16 +66,26 @@
         ============================== -->
         <!-- Botón que lleva al visor (arteria.html) -->
 
-        <div class="row" style="justify-content: center;">
-            <div class="col-2">
+        <div class="gallery-grid organos-gallery">
 
-                <a href="./bazo.html" class="btn btn-primary btn-lg shadow">
-                    <i class="bi bi-arrow-right-circle"></i> Bazo
+            <div class="animal-card">
+
+                <a href="./bazo/bazo.html">
+                    <img src="./img/bazo/foco1/4X.jpg" class="img-a" alt="Muestra histológica del bazo de Lagothrix">
                 </a>
 
+                <div class="animal-btn">
+                    <a href="./bazo/bazo.html" class="text-a btn btn-primary">
+                        <i class="bi bi-arrow-right-circle"></i> Bazo
+                    </a>
+                </div>
+
             </div>
+
         </div>
-    
+
+
+
     </div>
 
     <!-- Footer dinámico -->
@@ -81,4 +102,5 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>
