@@ -16,9 +16,9 @@
     <!-- ==============================
      ESTILOS PROPIOS
 ============================== -->
-    <link rel="stylesheet" href="../../../css/estiloGeneral.css" /><!-- estilos globales -->
-    <link rel="stylesheet" href="../../../css/estiloVisor.css" /> <!-- visor -->
-    <link rel="stylesheet" href="../../../css/estiloPanel.css" /><!-- panel lateral -->
+    <link rel="stylesheet" href="../../../../css/estiloGeneral.css" /><!-- estilos globales -->
+    <link rel="stylesheet" href="../../../../css/estiloVisor.css" /> <!-- visor -->
+    <link rel="stylesheet" href="../../../../css/estiloPanel.css" /><!-- panel lateral -->
 
 
 </head>
@@ -27,6 +27,12 @@
 
     <!-- Header dinámico (cargado por JS) -->
     <div id="header-container"></div>
+
+    <div class="container-fluid mt-3 px-4">
+        <a href="../sis_tegumentario.html" class="btn btn-outline-primary">
+            <i class="bi bi-arrow-left-circle"></i> Volver
+        </a>
+    </div>
     <!-- ==============================
      CONTENEDOR PRINCIPAL
 ============================== -->
@@ -50,6 +56,12 @@
                         <!-- PANEL DESCRIPCIÓN ---------------------------------------------->
 
                         <div id="panel-descripcion">
+
+                            <div class="paginador-focos">
+                                <a href="./piel.html" class="foco-btn activo">1</a>
+                                <a href="./piel2.html" class="foco-btn">2</a>
+                                <a href="./piel3.html" class="foco-btn">3</a>
+                            </div>
 
                             <h3 class="title">Piel</h3>
 
@@ -170,26 +182,26 @@
                                 <!-- IMAGEN INICIAL (4X) -->
                                 <!-- data-inicial="true" define la imagen que se carga al inicio -->
                                 <button class="thumb-btn" data-level="4" data-id="piel4x"
-                                    data-src="img/foco1/piel4x.jpg" data-inicial="true">
+                                    data-src="../img/foco1/piel4x.jpg" data-inicial="true">
                                 </button>
 
                                 <!-- IMAGEN 10X -->
                                 <button class="thumb-btn" data-level="10" data-id="piel10x"
-                                    data-src="img/foco1/piel10x.jpg">
+                                    data-src="../img/foco1/piel10x.jpg">
                                 </button>
 
 
                                 <!-- IMÁGENES 40X -->
                                 <button class="thumb-btn" data-level="40" data-id="piel40x"
-                                    data-src="img/foco1/piel40x.jpg">
+                                    data-src="../img/foco1/piel40x.jpg">
                                 </button>
 
                                 <button class="thumb-btn" data-level="40" data-id="piel40x2"
-                                    data-src="img/foco1/piel40x2.jpg">
+                                    data-src="../img/foco1/piel40x2.jpg">
                                 </button>
 
                                 <button class="thumb-btn" data-level="40" data-id="piel40x3"
-                                    data-src="img/foco1/piel40x3.jpg">
+                                    data-src="../img/foco1/piel40x3.jpg">
                                 </button>
 
 
@@ -265,31 +277,36 @@ Permiten navegar entre imágenes (niveles 4, 10, 40).
                                         data-w="0.2514" data-h="0.1433">
                                     </div>
 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-
-                                    <!-- ==============================
+    <!-- ==============================
      FOOTER DINÁMICO
 ============================== -->
-                                    <!-- Se carga contenido común (footer) mediante JS -->
-                                    <div id="footer-container"></div>
+    <!-- Se carga contenido común (footer) mediante JS -->
+    <div id="footer-container"></div>
 
-                                    <!-- ==============================
+    <!-- ==============================
      SCRIPTS
 ============================== -->
 
-                                    <!-- Plantilla: carga header/footer dinámicos -->
-                                    <script src="../../../js/plantilla.js"></script>
+    <!-- Plantilla: carga header/footer dinámicos -->
+    <script src="../../../../js/plantilla.js"></script>
 
-                                    <!-- Bootstrap JS (componentes interactivos) -->
-                                    <script
-                                        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap JS (componentes interactivos) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-                                    <!-- OpenSeadragon (motor del visor) -->
-                                    <script
-                                        src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+    <!-- OpenSeadragon (motor del visor) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
 
-                                    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
-                                    <script type="module" src="../../../js/main.js"></script>
+    <!-- Script principal PARA EL VISOR DE IMÁGENES -->
+    <script type="module" src="../../../../js/main.js"></script>
 </body>
 
 </html>
