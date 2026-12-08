@@ -71,144 +71,107 @@
                             <div class="text-content-area">
 
                                 <!-- = PÁGINA 4X (ACTIVA POR DEFECTO)-->
-                                <div class="pagina active" data-level="4" data-id="lengua4x">
+                                <div class="pagina active" data-level="4" data-id="serosa4x">
                                     <p><strong>AUMENTO 4X:</strong></p>
-                                    <p>
-                                        El tejido de la imagen corresponde a una lengua. Se logra evidenciar eritrocitos
-                                        en la luz y la pared del vaso conformado por:
-                                    </p>
-                                    <ul>
-                                        <li><strong>TI:</strong> Túnica íntima</li>
-                                        <li><strong>TM:</strong> Túnica media</li>
-                                        <li><strong>TA:</strong> Túnica adventicia</li>
-                                    </ul>
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
 
                                 <!-- = PÁGINA 10X -->
-                                <div class="pagina" data-level="10" data-id="mucosa10x">
+                                <div class="pagina" data-level="10" data-id="serosa10X">
                                     <p><strong>AUMENTO 10X:</strong></p>
-                                    <p>
-                                        <strong>Túnica íntima:</strong>
-                                        (E) Endotelio, (TC) tejido conectivo subendotelial y (ME) lámina elástica.
-                                    </p>
-                                    <p>
-                                        <strong>(TM) Túnica media:</strong>
-                                        Fibras de músculo liso.
-                                    </p>
-                                    <p>
-                                        <strong>(TA) Túnica adventicia:</strong>
-                                        Tejido conectivo laxo, (VS) vasos vasorum, nervios y vasos linfáticos.
-                                    </p>
-                                </div>
-
-
-                                <div class="pagina" data-level="40" data-id="mucosa10x2">
-                                    <p><strong>AUMENTO 40X:</strong></p>
-                                    <p>
-                                        <strong>Túnica media:</strong>
-                                        (CM) Células de músculo liso fusiformes con citoplasma no estriado.
-                                        <br>
-                                        Presencia de fibras reticulares, fibras de colágeno y fibras elásticas.
-                                    </p>
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
 
                                 <!-- = PÁGINA 40X -->
 
-                                <div class="pagina" data-level="40" data-id="mucosa40x">
+                                <div class="pagina" data-level="40" data-id="serosa40X">
                                     <p><strong>AUMENTO 40X:</strong></p>
-                                    <p>
-                                        <strong>Túnica íntima:</strong>
-                                        (E) Endotelio (epitelio plano simple), sostenido por lámina basal con colágeno,
-                                        proteoglicanos y glucoproteínas.
-                                        <br>
-                                        Capa subendotelial: (TC) tejido conectivo laxo con células musculares lisas.
-                                    </p>
+                                    <p>AGREGAR INFORMACIÓN</p>
                                 </div>
-                            </div>
 
-                            <!-- ==============================
+                                <!-- ==============================
      TOOLBAR (CONTROLES DEL VISOR)
 ============================== -->
-                            <div id="visor-toolbar" class="visor-toolbar">
+                                <div id="visor-toolbar" class="visor-toolbar">
 
-                                <!-- IZQUIERDA: navegación básica -->
-                                <div class="toolbar-left">
+                                    <!-- IZQUIERDA: navegación básica -->
+                                    <div class="toolbar-left">
 
-                                    <!-- Ir a imagen inicial -->
-                                    <button id="btn-home" class="btn-control">
-                                        <i class="bi bi-house"></i>
-                                    </button>
+                                        <!-- Ir a imagen inicial -->
+                                        <button id="btn-home" class="btn-control">
+                                            <i class="bi bi-house"></i>
+                                        </button>
 
-                                    <!-- Volver a la anterior (historial) -->
-                                    <button id="btn-back" class="btn-control">
-                                        <i class="bi bi-arrow-left"></i>
-                                    </button>
+                                        <!-- Volver a la anterior (historial) -->
+                                        <button id="btn-back" class="btn-control">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
 
-                                    <!-- Salir de pantalla completa -->
-                                    <button id="btn-exit" class="btn-control">
-                                        <i class="bi bi-x-circle"></i>
-                                    </button>
+                                        <!-- Salir de pantalla completa -->
+                                        <button id="btn-exit" class="btn-control">
+                                            <i class="bi bi-x-circle"></i>
+                                        </button>
 
+                                    </div>
+
+                                    <!-- CENTRO: controles del visor -->
+                                    <div class="toolbar-center">
+
+                                        <!-- Zoom out -->
+                                        <button id="zoom-out" class="btn-control">
+                                            <i class="bi bi-zoom-out"></i>
+                                        </button>
+
+                                        <!-- Zoom in -->
+                                        <button id="zoom-in" class="btn-control">
+                                            <i class="bi bi-zoom-in"></i>
+                                        </button>
+
+                                        <!-- Ajustar imagen a pantalla -->
+                                        <button id="fit-btn" class="btn-control">
+                                            <i class="bi bi-aspect-ratio"></i>
+                                        </button>
+
+                                        <!-- Activar/desactivar fullscreen -->
+                                        <button id="fullscreen-btn" class="btn-control">
+                                            <i class="bi bi-fullscreen"></i>
+                                        </button>
+
+                                        <!-- Mostrar/ocultar etiquetas -->
+                                        <button id="toggle-labels" class="btn-control">
+                                            <i class="bi bi-tag"></i>
+                                        </button>
+
+                                        <!-- Mostrar/ocultar panel lateral -->
+                                        <button id="btn-panel" class="btn-control">
+                                            <i class="bi bi-layout-sidebar"></i>
+                                        </button>
+                                    </div>
                                 </div>
-
-                                <!-- CENTRO: controles del visor -->
-                                <div class="toolbar-center">
-
-                                    <!-- Zoom out -->
-                                    <button id="zoom-out" class="btn-control">
-                                        <i class="bi bi-zoom-out"></i>
-                                    </button>
-
-                                    <!-- Zoom in -->
-                                    <button id="zoom-in" class="btn-control">
-                                        <i class="bi bi-zoom-in"></i>
-                                    </button>
-
-                                    <!-- Ajustar imagen a pantalla -->
-                                    <button id="fit-btn" class="btn-control">
-                                        <i class="bi bi-aspect-ratio"></i>
-                                    </button>
-
-                                    <!-- Activar/desactivar fullscreen -->
-                                    <button id="fullscreen-btn" class="btn-control">
-                                        <i class="bi bi-fullscreen"></i>
-                                    </button>
-
-                                    <!-- Mostrar/ocultar etiquetas -->
-                                    <button id="toggle-labels" class="btn-control">
-                                        <i class="bi bi-tag"></i>
-                                    </button>
-
-                                    <!-- Mostrar/ocultar panel lateral -->
-                                    <button id="btn-panel" class="btn-control">
-                                        <i class="bi bi-layout-sidebar"></i>
-                                    </button>
-                                </div>
-                            </div>
-                            <!-- ==============================
+                                <!-- ==============================
     IMÁGENES
 ============================== -->
-                            <!-- Funciona como fuente de datos para JS (crearEstructura).
+                                <!-- Funciona como fuente de datos para JS (crearEstructura).
 -->
-                            <div style="display:none;">
+                                <div style="display:none;">
 
-                                <!-- IMAGEN INICIAL (4X) -->
-                                <!-- data-inicial="true" define la imagen que se carga al inicio -->
-                                <button class="thumb-btn" data-level="4" data-id="serosa4x"
-                                    data-src="../../img/glandula_salival/serosa/foco2/E14-O43_4X.jpg"
-                                    data-inicial="true">
-                                </button>
+                                    <!-- IMAGEN INICIAL (4X) -->
+                                    <!-- data-inicial="true" define la imagen que se carga al inicio -->
+                                    <button class="thumb-btn" data-level="4" data-id="serosa4x"
+                                        data-src="../../img/glandula_salival/serosa/foco2/E14-O43_4X_4.jpg"
+                                        data-inicial="true">
+                                    </button>
 
-                                <!-- IMAGEN 10X -->
-                                <button class="thumb-btn" data-level="10" data-id="serosa10X"
-                                    data-src="../../img/glandula_salival/serosa/foco2/E14-O43_10X.jpg">
-                                </button>
+                                    <!-- IMAGEN 10X -->
+                                    <button class="thumb-btn" data-level="10" data-id="serosa10X"
+                                        data-src="../../img/glandula_salival/serosa/foco2/E14-O43_10X.jpg">
+                                    </button>
 
-                                <!-- IMÁGENES 40X -->
-                                <button class="thumb-btn" data-level="40" data-id="serosa40X"
-                                    data-src="../../img/glandula_salival/serosa/foco2/E14-O43_40X_3.jpg">
-                                </button>
-                            </div>
+                                    <!-- IMÁGENES 40X -->
+                                    <button class="thumb-btn" data-level="40" data-id="serosa40X"
+                                        data-src="../../img/glandula_salival/serosa/foco2/E14-O43_40X_3.jpg">
+                                    </button>
+                                </div>
                                 <!-- ==============================
     ETIQUETAS
 ============================== -->
@@ -246,9 +209,18 @@ Permiten navegar entre imágenes (niveles 4, 10, 40).
     data-label        → texto mostrado en hover = 4X, 10X o 40X
     -->
                                         <!-- CUADRANTE PARA LLEVAR A 10X DESDE 4X -->
+                                        <div data-parent="4" data-parent-id="serosa4x" data-target="serosa10X"
+                                            data-target-level="10" data-label="10X" data-x="0.2973" data-y="0.1267"
+                                            data-w="0.4015" data-h="0.2306">
+                                        </div>
 
 
                                         <!-- CUADRANTES PARA LLEVAR A 40X DESDE 10X -->
+
+                                        <div data-parent="10" data-parent-id="serosa10X" data-target="serosa40X"
+                                            data-target-level="40" data-label="40X" data-x="0.113" data-y="0.4454"
+                                            data-w="0.2571" data-h="0.1165">
+                                        </div>
 
                                     </div>
                                 </div>
